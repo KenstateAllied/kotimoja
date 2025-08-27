@@ -3,7 +3,7 @@ import Banner from './Banner';
 import LoginModal from './LoginModal';
 import RegisterModal from './RegisterModal';
 //import sanjaySarogi from '../assets/sanjaysarogi.jpg';
-import sanjaySarogi from '../assets/sanjaysaraogi.jpg';
+import sanjaySarogi from '../assets/gov1.jpg';
 
 const Navbar = () => {
   const [isLoginOpen, setIsLoginOpen] = useState(false);

@@ -71,7 +71,7 @@ const LoginModal = ({ isOpen, onClose }) => {
         >
           <X size={24} />
         </button>
-        <h2 className="text-orange-600 font-semibold text-sm">SANJAY SARAOGI</h2>
+        <h2 className="text-orange-600 font-semibold text-sm">Gov Jonathan Bii</h2>
         <h1 className="text-3xl font-bold text-gray-900 mb-6">Login</h1>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4">
